@@ -3,7 +3,7 @@
 Daily DSA practice in C++.
 
 ## Progress
-- Total solved: 21
+- Total solved: 20+.
 - Topics: Arrays, Strings, Two Pointers, Binary Search
 
 ## Structure
